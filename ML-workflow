@@ -1,0 +1,103 @@
+Workflow of a ML project
+
+A. Problem understanding
+[ ] Define target
+[ ] Define row meaning
+[ ] Define problem type
+[ ] Define business goal
+[ ] Define costly errors
+
+B. Load and inspect
+[ ] Load data
+[ ] Check shape
+[ ] Check head
+[ ] Check info
+[ ] Check describe
+[ ] Check missing values
+[ ] Check duplicates
+
+C. Column understanding
+[ ] Identify ID columns
+[ ] Identify numeric columns
+[ ] Identify categorical columns
+[ ] Identify datetime columns
+[ ] Identify target column
+[ ] Identify possible leakage columns
+
+D. Target analysis
+[ ] Check target distribution
+[ ] Check imbalance
+[ ] Choose suitable metrics
+
+E. Data cleaning
+[ ] Fix data types
+[ ] Handle missing values
+[ ] Handle duplicates
+[ ] Check invalid values
+[ ] Check meaningful zeros
+
+F. Skewness and outliers
+[ ] Check skewness
+[ ] Plot histograms
+[ ] Plot boxplots
+[ ] Check percentiles
+[ ] Decide keep/remove/transform/cap/flag
+
+G. EDA
+[ ] Numeric distributions
+[ ] Categorical distributions
+[ ] Numeric vs target
+[ ] Categorical vs target
+[ ] Correlation
+[ ] Time patterns
+[ ] Write findings
+
+H. Feature engineering
+[ ] Difference features
+[ ] Ratio features
+[ ] Log features
+[ ] Flag features
+[ ] Bucket features
+[ ] Time features
+[ ] Aggregation features
+[ ] Trend features
+[ ] Interaction features
+
+I. Leakage check
+[ ] Remove future information
+[ ] Remove target-like columns
+[ ] Remove columns not available at prediction time
+
+J. Modeling preparation
+[ ] Define X and y
+[ ] Split train/test
+[ ] Build preprocessing pipeline
+[ ] Impute missing values
+[ ] Encode categories
+[ ] Scale numeric features if needed
+
+K. Modeling
+[ ] Train baseline model
+[ ] Train simple model
+[ ] Train tree model
+[ ] Train boosting model
+[ ] Compare models
+
+L. Evaluation
+[ ] Use correct metrics
+[ ] Check confusion matrix
+[ ] Check PR-AUC for imbalance
+[ ] Check ROC-AUC
+[ ] Check regression errors if regression
+
+M. Improvement
+[ ] Tune hyperparameters
+[ ] Tune threshold
+[ ] Do error analysis
+[ ] Improve features if needed
+
+N. Finalization
+[ ] Explain feature importance
+[ ] Write conclusions
+[ ] Save model/pipeline
+[ ] Test on new sample
